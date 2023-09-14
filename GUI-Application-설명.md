@@ -1,0 +1,1 @@
+파이썬의 kivy library와 lang을 이용하여 화면을 구성하였다. 
